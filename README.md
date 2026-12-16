@@ -114,4 +114,4 @@ BMW, Chevrolet, Ford, Honda, Mazda, Nissan, Subaru, Tesla, Toyota, and Volkswage
 
 ## Credits and AI Use
 
-*(Edit this to be accurate.)* I wrote the `Car`, `FileIO`, and `Validation` classes and the original driver design. I used Claude (an AI assistant) to help with the window layout, the make/model filtering, the update and delete buttons, the image display, the sample CSV data, and code review. I reviewed, tested, and understand the code I submitted.
+I wrote the `Car`, `FileIO`, `Validation`, and most of the `Driver_swing` classes utilized for the program. Claude (an AI assistant) was able to help with the window layout, the make/model filtering, and code review. All code was reviewed and tested; I understand the code I submitted.
