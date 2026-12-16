@@ -111,7 +111,7 @@ BMW, Chevrolet, Ford, Honda, Mazda, Nissan, Subaru, Tesla, Toyota, and Volkswage
 - The program expects the image to already be in `vehicle_images`; it does not copy images for you.
 - A hand-edited CSV with a missing or misspelled column can fail to load.
 
-There were many more features that I would have like to have had ready for the end of this project. I underestimated the amount of data filtration that would be needed to make this program as realistic as possible. For example, a classmate made it apparent to me that certain data field options should remain omitted depending on the prior options the user picked. If you are adding a Honda Accord to the vehicle list, you should not be able to select 8 cylinders in the dropdown box; that's just not realistic. Limitations such as this made it more difficult to create a program that felt relevant and not just a learning experience. I did, however, learn a lot about JComboBoxes, look-up tables (using Map and EnumMap), and ImaageIcons.
+There were many more features that I would have like to have had ready for the end of this project. I underestimated the amount of data filtration that would be needed to make this program as realistic as possible. For example, a classmate made it apparent to me that certain data field options should remain omitted depending on the prior options the user picked. If you are adding a Honda Accord to the vehicle list, you should not be able to select 8 cylinders in the dropdown box; that's just not realistic. Limitations such as this made it more difficult to create a program that felt relevant and not just a learning experience. I did, however, learn a lot about JComboBoxes, look-up tables (using Map and EnumMap), and ImageIcons.
 
 ## Credits and AI Use
 
